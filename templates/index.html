@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body style="text-align:center; background:black; color:white;">
+
+<h1>🌌 Space Name Generator</h1>
+
+<form method="POST">
+    <input type="text" name="name" placeholder="Enter your name" required>
+    <button type="submit">Generate</button>
+</form>
+
+{% if image_path %}
+    <h2>Your Wallpaper:</h2>
+    <img src="{{ image_path }}" width="800"><br><br>
+
+    <a href="/download">⬇ Download 4K</a><br><br>
+    <a href="/info">📄 View Image Info</a>
+{% endif %}
+
+</body>
+</html>
